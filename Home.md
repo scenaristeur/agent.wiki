@@ -7,3 +7,7 @@ Welcome to the agent wiki!
 * https://fr.wikipedia.org/wiki/Carte_heuristique
 * https://fr.wikipedia.org/wiki/Noosph%C3%A8re
 * https://fr.wikipedia.org/wiki/Knowledge_graph
+
+
+***
+* examples https://github.com/scenaristeur/agent/wiki/Examples
