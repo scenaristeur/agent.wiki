@@ -11,7 +11,7 @@ Welcome to the agent wiki!
 - saisie des infos en mode Mindmap
 - enregistrement /stockage des connaissances en mode décentralisé
 - partage des connaissances en mode noosphère
-- navigation dans les connaissances en mode metaverse
+- navigation dans les connaissances en mode 3D metaverse
 
 
 ***
